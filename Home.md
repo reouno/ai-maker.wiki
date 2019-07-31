@@ -6,4 +6,5 @@ Welcome to the ai-maker wiki!
 
 ## Development
 
-[[setup environments|setup-environments]]
+- [[Setup environments|setup-environments]] 
+- [[Development logs|dev-logs]]
